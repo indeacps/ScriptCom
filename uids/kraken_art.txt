@@ -1,4 +1,5 @@
 # Growtopia user id + script id, one per line. Generated automatically - do not edit.
+22388 auto_hoster
 1058354 auto_hoster
 22388 kraken_art
 172198 kraken_art
